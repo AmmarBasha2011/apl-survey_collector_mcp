@@ -1,20 +1,20 @@
 {
-  "name": "survey_collector_mcp",
-  "package": "survey-collector-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة survey_collector_mcp — مكتبة survey_collector للغة APL للغة APL",
-  "description": "مكتبة survey_collector للغة APL. كلمات عربية للغة APL تلف حزمة survey_collector.",
-  "entry": "survey_collector_mcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "survey-collector-mcp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "survey_collector_mcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-survey_collector_mcp"
+ "name": "survey_collector_mcp",
+ "package": "survey-collector-mcp",
+ "version": "1.0.0",
+ "title": "مكتبة survey_collector_mcp للغة APL",
+ "description": "مكتبة survey_collector للغة APL. كلمات عربية للغة APL تلف حزمة survey_collector.",
+ "entry": "survey_collector_mcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "survey-collector-mcp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "survey_collector_mcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-survey_collector_mcp"
 }
